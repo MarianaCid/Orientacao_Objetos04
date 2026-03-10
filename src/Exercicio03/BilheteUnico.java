@@ -16,8 +16,8 @@ public class BilheteUnico {
         this.tipoTarifa = tipoTarifa;
     }
 
-    public void passarCatraca() {
 
+    public boolean passarCatraca() {
         double valor = VALORTARIFA;
 
         if (tipoTarifa.equalsIgnoreCase("Estudante")
@@ -26,10 +26,19 @@ public class BilheteUnico {
         }
 
         if (saldo < valor) {
-            return;
+            return false;
         }
 
         saldo = saldo - valor;
-    }
+        return true;
 
     }
+
+    public void carregar(double valor){
+        this.saldo += valor;
+    }
+
+
+
+
+}
