@@ -51,7 +51,8 @@ public class Main {
     }
 
     private static void passarNaCatraca() {
-       if(bilhete.passarCatraca() == false){
+        //Podemos usar == ou ! para falar diferente ou não
+       if(!bilhete.passarCatraca()){
            System.out.println("--------------------------------");
            System.out.println("Saldo Insuficiente!");
            System.out.println("--------------------------------");
